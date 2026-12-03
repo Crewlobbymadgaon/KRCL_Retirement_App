@@ -1,0 +1,14 @@
+{
+  "name": "Konkan Railway Retirement Register",
+  "short_name": "KRCL Retirements",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#007bff",
+  "description": "Staff retirement register for Konkan Railway running staff.",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}
